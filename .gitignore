@@ -44,3 +44,5 @@ out/
 
 build/
 .gradle/
+config.bat
+node_modules
